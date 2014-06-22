@@ -1,3 +1,5 @@
+This is the roadmap for the project. The web-frontend is scheduled to begin development post-midterms.
+
 - [x] Core PRU Firmware & Kernel Module : Ready for first public release  
   Features implemented:
     * One-shot or continuous capture
