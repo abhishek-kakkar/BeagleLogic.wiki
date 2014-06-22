@@ -2,7 +2,7 @@
 
 ## Build Instructions
 (assuming the BeagleLogic repo has been cloned to ~/BeagleLogic)  
-This project is under active development, so it is recommended to run "git pull" to pull in the latest changes before proceeding with these instructions!
+This project is under active development, so it is recommended to run "git pull" in the latest changes before proceeding with these instructions!
 
 ### 1. PRU Firmware
 You need to set the following environment variables beforehand:
