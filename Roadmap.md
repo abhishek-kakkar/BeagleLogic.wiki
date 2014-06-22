@@ -1,5 +1,3 @@
-## BeagleLogic Roadmap
-
 - [x] Core PRU Firmware & Kernel Module : Ready for first public release  
   Features implemented:
     * One-shot or continuous capture
