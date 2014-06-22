@@ -1,4 +1,4 @@
-This page contains a list of known issues 
+This page contains a list of known issues    
 Please contact me to add an issue which you might have found, with clear steps on how to reproduce it.
 ### Core
 * Non-blocking I/O not implemented on /dev/beaglelogic
