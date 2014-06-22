@@ -1,0 +1,45 @@
+*Assuming that BeagleLogic kernel module and the device tree overlay has been compiled in/installed into your BeagleBone Black*
+
+Load the BeagleLogic device tree overlay using:  
+```
+echo BB-BEAGLELOGIC > /sys/devices/bone_capemgr.*/slots
+```
+This should load the remoteproc and BeagleLogic kernel modules if they have been compiled in.
+
+Load BeagleLogic (if installed as a kernel module) using:
+```
+modprobe beaglelogic
+```
+Examine the kernel logs to confirm that BeagleLogic module has indeed been loaded using `dmesg | tail -10`  
+You should see something like:
+```
+[  385.063026] BeagleLogic loaded and initializing
+[  385.063725] misc beaglelogic: BeagleLogic PRU Firmware version: 0.2
+[  385.063817] misc beaglelogic: Device supports max 128 vector transfers
+[  385.063904] misc beaglelogic: Valid PRU capture context structure found at offset 0000
+[  385.063976] misc beaglelogic: Default sample rate=50000000 Hz, sampleunit=1, triggerflags=0. Buffer in units of 4194304 bytes each
+```
+This means that the PRUs will be configured to capture logic data at 50 MHz, 1 byte (8 bits per sample) and one-shot capture.
+
+At this point BeagleLogic cannot be run as it has no memory allocated to it. Allocate memory by writing the size in bytes to this sysfs attribute
+```
+echo 33554432 > /sys/devices/virtual/misc/beaglelogic/memalloc
+```
+A log message like this means the allocation was successful [We requested for 32 MB of buffer space and it was fulfilled]. It is unlikely that allocation will fail unless very large amounts of space is requested. I have personally tested this till 320 MB
+```
+[  385.115241] misc beaglelogic: Successfully allocated 33554432 bytes of memory.
+```
+Now, to capture data from the analyzer a simple "dd" will do ;) :
+```
+root@beaglebone:~# dd if=/dev/beaglelogic of=testfile.bin bs=1M count=32
+32+0 records in
+32+0 records out
+33554432 bytes (34 MB) copied, 0.775558 s, 43.3 MB/s
+```
+And dmesg will show:
+```
+[  968.362729] misc beaglelogic: capture started with sample rate=50000000 Hz, sampleunit=1, triggerflags=0
+[  969.127516] misc beaglelogic: capture session ended
+```
+Congratulations! You've just captured your first set of 32M Logic samples with BeagleLogic.
+This can be passed onto sigrok-cli using the supported "binary format" for further viewing or processing right away.
