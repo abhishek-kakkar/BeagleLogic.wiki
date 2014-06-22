@@ -1,8 +1,8 @@
 *You can skip step 1 by downloading beaglelogic-firmware.tar.gz from http://goo.gl/770FTZ and extract into /lib/firmware on the BeagleBone Black. You still need to build the kernel modules though*
 
 ## Build Instructions
-(assuming the BeagleLogic repo has been cloned to ~/BeagleLogic)
-This project is under active development, so please run "git pull" to pull in the latest changes before proceeding with the instructions.
+(assuming the BeagleLogic repo has been cloned to ~/BeagleLogic)  
+This project is under active development, so it is recommended to run "git pull" to pull in the latest changes before proceeding with these instructions!
 
 ### 1. PRU Firmware
 You need to set the following environment variables beforehand:
