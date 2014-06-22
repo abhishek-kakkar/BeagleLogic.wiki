@@ -6,8 +6,8 @@ Download beaglelogic-firmware.tar.gz from http://goo.gl/770FTZ and extract into 
 
 ### PRU Firmware
 You need to set the following environment variables beforehand:
- * PATH=<path-to-clpru>/bin 
- * PRU_C_DIR=<path-to-clpru>/include;<path-to-clpru>/lib
+ * PATH=`  \<path-to-clpru\>/bin  `
+ * PRU_C_DIR=`  \<path-to-clpru\>/include;\<path-to-clpru\>/lib  `
 ```
 abhishek@abhishek:~$ cd BeagleLogic/beaglelogic-firmware/
 abhishek@abhishek:~/BeagleLogic/beaglelogic-firmware$ make
