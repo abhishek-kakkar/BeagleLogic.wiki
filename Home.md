@@ -1,7 +1,6 @@
 **Welcome to the BeagleLogic wiki!**
 
-[Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Build-BeagleLogic) for instructions on how to build BeagleLogic kernel modules
-
+[Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Build-BeagleLogic) for instructions on how to build BeagleLogic kernel modules  
 [Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Getting-Started) to get started, once the modules have been built and installed
 
 BeagleLogic is a Google Summer of Code 2014 Project with BeagleBoard.org that aims to realize a logic analyzer as a learning tool using the Programmable Real-Time Units (PRUs) on the BeagleBone Black.
