@@ -3,7 +3,7 @@ Please contact me to add an issue which you might have found, with clear steps o
 ### Core
 * Non-blocking I/O not implemented on /dev/beaglelogic
 * Sample buffer may be corrupted at high samplerates and low buffer sizes [especially 100 MHz, 16-bit].  
-  Workaround: *Please try to allocate a larger buffer and use one-shot sample rate at this speed*
+  Workaround: *Allocate a larger buffer and use one-shot sample rate at this speed*
 
 ### libbeaglelogic
 *TBD*
