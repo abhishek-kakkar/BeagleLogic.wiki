@@ -4,7 +4,7 @@ Clone the 4 principal repositories of sigrok into the directory in which BeagleL
 * libsigrokdecode
 * sigrok-cli
 
-Get this package of libraries pulled in from the Debian rootfs that are required for compilation to succeed and extract it into BeagleLogic/usr [not /usr on the PC]
+Get [this package](http://goo.gl/770FTZ/sigrok-arm-libraries.tar.gz) of libraries pulled in from the Debian rootfs that are required for compilation to succeed and extract it into BeagleLogic/usr [not /usr on the PC]
 
 You need arm-linux-gnueabihf to build.
 
