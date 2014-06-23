@@ -3,6 +3,7 @@
 ## Build Instructions
 (assuming the BeagleLogic repo has been cloned to ~/BeagleLogic)  
 This project is under active development, so it is recommended to run "git pull" in the latest changes before proceeding with these instructions!
+You need arm-linux-gnueabihf- to build the kernel modules. This guide has been written with reference to arm-linux-gnueabihf-gcc [Ubuntu Linaro v4.8.2]
 
 ### 1. PRU Firmware
 You need to set the following environment variables beforehand:
