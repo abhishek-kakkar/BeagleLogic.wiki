@@ -13,6 +13,7 @@ From a shell, run:
 abhishek@abhishek:~/BeagleLogic$./sigrok-build-beaglebone
 ```
 And let it do the magic :smiley:  
+
 Once done, run
 ```
 abhishek@abhishek:~/BeagleLogic$./sigrok-build-beaglebone
