@@ -15,5 +15,5 @@ Core Specifications:
 * **Sample Rate**: 100 kHz to 100 MHz [(100/n) MHz n=integer]
 * **Sample Size**: 8-bit or 16-bit [a maximum of 12 inputs: P8_39 to P8_46, P8_27 to P28_30]
 * **Sample Depth**: Depends on the free RAM in the system. Starting from a minimum of 8 MB upto 320 MB of the system RAM can be reserved for BeagleLogic operation.
-* **Sampling Mode**: One-Shot or Continuous Sampling sans hardware triggers [will use soft-triggering infrastructure which is being implemented in sigrok]  
+* **Sampling Mode**: One-Shot or Continuous Sampling *sans* hardware triggers [will use soft-triggering infrastructure which is being implemented in sigrok]  
 However continuous sampling at high sample rates [more than 50 MHz 8-bit] are likely to result in buffer drops, recommended running at 20 MHz or less.
