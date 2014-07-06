@@ -1,4 +1,4 @@
-*You can skip step 1 by downloading beaglelogic-firmware.tar.gz from http://goo.gl/770FTZ and extract into /lib/firmware on the BeagleBone Black. You still need to build the kernel modules though*
+*You can skip step 1 by downloading beaglelogic-firmware.tar.gz from (here)[https://d8a0b5d606f320db2dca525de17833da935fbbb0.googledrive.com/host/0B7U2bJEjkNeZSVVBMFU4WVBkS2c/] and extract into /lib/firmware on the BeagleBone Black. You still need to build the kernel modules though*
 
 ## Build Instructions
 (assuming the BeagleLogic repo has been cloned to ~/BeagleLogic)  
@@ -17,7 +17,7 @@ abhishek@abhishek:~/BeagleLogic/beaglelogic-firmware$ make install-tobb
 This scp'es the generated firmware binaries into the appropriate directory. If you are using a non-standard hostname, please add BBHOST=root@ip-address-to-beaglebone [makefile assumes this to be 192.168.7.2] in the make invocation.
 
 ### 2. Kernel Module & Device tree
-You can download [this patchset](http://goo.gl/770FTZ/patchset.tar.gz) for including the remoteproc bindings and device tree file BeagleLogic into the kernel tree of v3.8.13, I will be sending the patches for inclusion in the BeagleBone vendor kernels so expect these patches to be present in future kernel versions.
+You can download [this patchset](https://d8a0b5d606f320db2dca525de17833da935fbbb0.googledrive.com/host/0B7U2bJEjkNeZSVVBMFU4WVBkS2c/patchset.tar.gz) for including the remoteproc bindings and device tree file BeagleLogic into the kernel tree of v3.8.13, I will be sending the patches for inclusion in the BeagleBone vendor kernels so expect these patches to be present in future kernel versions.
 
 There are two patches to apply. Ignore the whitespace warnings and build the kernel.
 
