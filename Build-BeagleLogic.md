@@ -1,4 +1,4 @@
-*You can skip step 1 by downloading beaglelogic-firmware.tar.gz from (here)[https://d8a0b5d606f320db2dca525de17833da935fbbb0.googledrive.com/host/0B7U2bJEjkNeZSVVBMFU4WVBkS2c/] and extract into /lib/firmware on the BeagleBone Black. You still need to build the kernel modules though*
+*You can skip step 1 by downloading beaglelogic-firmware.tar.gz from [here](https://d8a0b5d606f320db2dca525de17833da935fbbb0.googledrive.com/host/0B7U2bJEjkNeZSVVBMFU4WVBkS2c/) and extract into /lib/firmware on the BeagleBone Black. You still need to build the kernel modules though*
 
 ## Build Instructions
 (assuming the BeagleLogic repo has been cloned to ~/BeagleLogic)  
