@@ -1,19 +1,29 @@
-**Welcome to the BeagleLogic wiki!**
+# Welcome to the BeagleLogic wiki!
+
+###### _Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
 
 [Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Build-BeagleLogic) for instructions on how to build BeagleLogic kernel modules  
 [Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Getting-Started) to get started, once the modules have been built and installed
 
-BeagleLogic is a Google Summer of Code 2014 Project with BeagleBoard.org that aims to realize a logic analyzer as a learning tool using the Programmable Real-Time Units (PRUs) on the BeagleBone Black.
+_**Your BeagleBone. Now a Logic Analyzer.**_
 
-The core of the logic analyzer is a kernel driver that interfaces to the PRU Firmware via the remoteproc interface and performs memory management wherein the PRU directly writes logic samples to the DDR RAM.
+BeagleLogic turns your BeagleBone [Black] into a 14-channel, 100Msps Logic Analyzer. Once loaded, it presents itself as a character device node **/dev/beaglelogic**.
 
-The kernel driver forms the base of [sigrok](http://www.sigrok.org/) bindings for BeagleLogic, the implementation of which is in progress at the time of writing. sigrok bindings for BeagleLogic will enable it as a powerful debugging and learning tool.
+The core of the logic analyzer is the 'beaglelogic' kernel module that reserves memory for and drives the two Programmable Real-Time Units (PRU) via the remoteproc interface wherein the PRU directly writes logic samples to the System Memory (DDR RAM) at the configured sample rate one-shot or continuously without intervention from the ARM core.
 
-A HTML5 Web frontend for the BeagleLogic is queued and will be implemented once the sigrok bindings for BeagleLogic are complete.
+BeagleLogic can be used stand-alone for doing binary captures without any special client software.
+```
+dd if=/dev/beaglelogic of=mydump bs=1M count=1
+```
+is sufficient to grab a binary dump, once sample rate has been configured via [sysfs](http://github.com/abhishek-kakkar/BeagleLogic/wiki/sysfs-attributes-Reference).
+
+When used in conjunction with the [sigrok](http://www.sigrok.org/) library, BeagleLogic supports software triggers and decoding over 30 different digital protocols. Since the BeagleLogic bindings for libsigrok have been merged upstream, the latest built-from-source sigrok libraries and tools support capturing from BeagleLogic.
+
+BeagleLogic also offers a web interface [(demo)](http://beaglelogic.github.io/webapp) which, once installed on the BeagleBone, can be accessed from port 4000 and can be used for low-volume captures (upto 3K samples). It makes BeagleLogic a useful tool for beginners as a learning tool to learn about digital protocols.
 
 Core Specifications:
-* **Sample Rate**: 100 kHz to 100 MHz [(100/n) MHz n=integer]
-* **Sample Size**: 8-bit or 16-bit [a maximum of 12 inputs: P8_39 to P8_46, P8_27 to P28_30]
+* **Sample Rate**: 10 Hz to 100 MHz [(100/N) MHz; integer N]
+* **Sample Size**: 8-bit or 16-bit [a maximum of 14 inputs: P8_39 to P8_46, P8_27 to P28_30, P8_20 and P8_21 (after disabling the eMMC)]
 * **Sample Depth**: Depends on the free RAM in the system. Starting from a minimum of 8 MB upto 320 MB of the system RAM can be reserved for BeagleLogic operation.
-* **Sampling Mode**: One-Shot or Continuous Sampling *sans* hardware triggers [will use soft-triggering infrastructure which is being implemented in sigrok]  
-However continuous sampling at high sample rates [more than 50 MHz 8-bit] are likely to result in buffer drops, recommended running at 20 MHz or less.
+* **Sampling Mode**: One-Shot or Continuous Sampling, software-triggered [in conjunction with sigrok]  
+*Please Note: Continuous Sampling is subject to constraints on the link between the RAM and secondary storage/PC and CPU processing time before buffers begin to be dropped.*
