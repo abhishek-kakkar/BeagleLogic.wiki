@@ -29,10 +29,11 @@ root@beaglebone:~# cat  /sys/devices/virtual/misc/beaglelogic/buffers
 
 ### memalloc [rw]
 Reading this attribute returns the current size of the sampling buffer.
-Writing to this attributes sets aside that memory size rounded up to the nearest 4 MB unit, subject to a minimum of 8 MB. Upto 320 MB has been personally tested by me.
+Writing to this attributes sets aside that memory size rounded up to the nearest 4 MB unit, subject to a minimum of 8 MB. Upto 320 MB has been personally tested by the developer.
 
 ### samplerate [rw]
-Gets or sets Samplerate in Hz. Legal values are between 100000 and 100000000.
+Gets or sets Samplerate in Hz. Legal values are between 1 to 100000000.  
+_(as of now, the kernel module will wait until a complete 4 MB buffer is filled up, hence it is recommended to keep the sample rate reasonably high to reduce the waiting time)_
 
 ### sampleunit [rw]
 Sample unit: 0 = 8 bits ; 1 = 16 bits
@@ -42,8 +43,11 @@ Sample unit: 0 = 8 bits ; 1 = 16 bits
 1 = Continuous sampling [Buffers are filled in a continous manned until sampling is aborted]
 If data is not removed fast enough as it arrived, it may be overwritten. Kernel logs can reveal where the overrun had occurred.
 
+-----------------
+###### Under the hood. <br>For testing purposes only.
+
 ### state [rw]
-*For use with mmap interface only, not to be mixed with read() operation [which auto-triggers the sampling]*
+*For use with mmap interface only, not to be mixed with read() operation [which auto-triggers the sampling]*  
 Writing a 1 to it triggers sampling. Writing a 0 aborts a currently running sampling operation.  
 While BeagleLogic is running a sampling operation, this blccks and returns the sequence number of the last buffer written.
 
