@@ -1,4 +1,4 @@
-Let's take at the look at the attributes in the directory of BeagleLogic
+Let's take a look at the sysfs attributes that BeagleLogic module exports.
 ```
 root@beaglebone:~# ls /sys/devices/virtual/misc/beaglelogic/ -l
 total 0
