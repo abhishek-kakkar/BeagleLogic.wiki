@@ -1,3 +1,7 @@
+*Please note: The HDMI Cape needs to be disabled as the logic analyzer inputs are the same as the inputs to the HDMI Framer: P8_39-P8_46, P8_27-P8_30. If you need 2 extra channels P8_20 and P8_21 , you need to disable the onboard eMMC as well.*
+
+*To disable the HDMI cape, you need to edit uEnv.txt in the boot partition, which also shows up when you connect your BeagleBone to the computer as Mass Storage, or at /boot/uboot/uEnv.txt . Find and uncomment the line below the one that says "Disable HDMI". A similar procedure has to be followed for disabling the eMMC if so required.*
+
 *Assuming that BeagleLogic kernel module and the device tree overlay has been compiled in/installed into your BeagleBone Black*
 
 Load the BeagleLogic device tree overlay using:  
