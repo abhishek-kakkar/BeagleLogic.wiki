@@ -16,6 +16,6 @@ And let it do the magic :smiley:
 
 Once done, run
 ```
-abhishek@abhishek:~/BeagleLogic$./sigrok-build-beaglebone
+abhishek@abhishek:~/BeagleLogic$./sigrok-deploy-beaglebone
 ```
 The modules will be copied over to your BBB. If you have a non-standard hostname, please edit the script.
