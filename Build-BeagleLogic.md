@@ -11,6 +11,12 @@ You need arm-linux-gnueabihf- to build the kernel modules. This guide has been w
 You need to set the following environment variables beforehand:
  * PATH=`  <path-to-clpru>/bin  `
  * PRU_C_DIR=`  <path-to-clpru>/include;<path-to-clpru>/lib  `
+
+Information on how to install clpru on debian can be found [here](http://elinux.org/Beagleboard:BeagleBoneBlack_Debian#TI_PRU_Code_Generation_Tools).
+On a vanilla debian installation the environment will be:
+ * PATH="/usr/bin" 
+ * PRU_C_DIR="/usr/share/ti/cgt-pru/include;/usr/share/ti/cgt-pru/lib" 
+
 ```
 abhishek@abhishek:~$ cd BeagleLogic/beaglelogic-firmware/
 abhishek@abhishek:~/BeagleLogic/beaglelogic-firmware$ make
