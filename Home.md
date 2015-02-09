@@ -2,7 +2,10 @@
 
 ###### _Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
 
-[Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Build-BeagleLogic) for instructions on how to build BeagleLogic kernel modules  
+**New:** Introducing the BeagleLogic cape. [Click here for more details](https://github.com/abhishek-kakkar/BeagleLogic/wiki/The-BeagleLogic-Cape)
+
+[Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Build-BeagleLogic) for instructions on how to build BeagleLogic kernel modules
+
 [Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Getting-Started) to get started, once the modules have been built and installed
 
 _**Your BeagleBone. Now a Logic Analyzer.**_
