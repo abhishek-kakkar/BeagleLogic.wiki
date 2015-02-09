@@ -23,7 +23,7 @@ BeagleLogic also offers a web interface [(demo)](http://beaglelogic.github.io/we
 
 Core Specifications:
 * **Sample Rate**: 10 Hz to 100 MHz [(100/N) MHz; integer N]
-* **Sample Size**: 8-bit or 16-bit [a maximum of 14 inputs: P8_39 to P8_46, P8_27 to P28_30, P8_20 and P8_21 (after disabling the eMMC)]
+* **Sample Size**: 8-bit or 16-bit [a maximum of 14 inputs: P8_39 to P8_46, P8_27 to P8_30, P8_20 and P8_21 (after disabling the eMMC)]
 * **Sample Depth**: Depends on the free RAM in the system. Starting from a minimum of 8 MB upto 320 MB of the system RAM can be reserved for BeagleLogic operation.
 * **Sampling Mode**: One-Shot or Continuous Sampling, software-triggered [in conjunction with sigrok]  
 *Please Note: Continuous Sampling is subject to constraints on the link between the RAM and secondary storage/PC and CPU processing time before buffers begin to be dropped.*
