@@ -1,8 +1,8 @@
 Clone the 4 principal repositories of sigrok into the directory in which BeagleLogic has been cloned:
-* libserialport
-* libsigrok
-* libsigrokdecode
-* sigrok-cli
+* [libserialport](git://sigrok.org/libserialport)
+* [libsigrok](git://sigrok.org/libsigrok)
+* [libsigrokdecode](git://sigrok.org/libsigrokdecode)
+* [sigrok-cli](git://sigrok.org/sigrok-cli)
 
 Get [this package](https://d8a0b5d606f320db2dca525de17833da935fbbb0.googledrive.com/host/0B7U2bJEjkNeZSVVBMFU4WVBkS2c/sigrok-arm-libraries.tar.gz) of libraries pulled in from the Debian rootfs that are required for compilation to succeed and extract it into BeagleLogic/usr [not /usr on the PC]
 
