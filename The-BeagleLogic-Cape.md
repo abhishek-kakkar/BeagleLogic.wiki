@@ -10,6 +10,6 @@ There are two rows of pins - the upper one is the actual signal input and just b
 
 As a value-add feature the BeagleBone expansion headers P8 and P9 are indexed after every 10 pins.
 
-Read more about the [cape design notes](http://theembeddedkitchen.net/introducing-the-beaglelogic-cape/295) and the [assembly and testing of the first prototype](theembeddedkitchen.net/the-beaglelogic-cape-assembly-and-testing/344).
+Read more about the [cape design notes](http://theembeddedkitchen.net/introducing-the-beaglelogic-cape/295) and the [assembly and testing of the first prototype](http://theembeddedkitchen.net/the-beaglelogic-cape-assembly-and-testing/344).
 
 You can browse the cape/ folder for the KiCAD design. Gerber files are available for downloaded separately.
