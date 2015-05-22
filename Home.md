@@ -2,9 +2,14 @@
 
 ###### _Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
 
-**New:** Introducing the BeagleLogic cape. [Click here for more details](https://github.com/abhishek-kakkar/BeagleLogic/wiki/The-BeagleLogic-Cape). 
+Want to know the internals of BeagleLogic? Here's a series of blog articles that describe the internals of BeagleLogic:
+  *  [The PRU Side of things](http://theembeddedkitchen.net/beaglelogic-building-a-logic-analyzer-with-the-prus-part-1/449)
+  * [Coming Soon] Kernel Driver
 
-*Please consider filling up this [short survey](https://docs.google.com/forms/d/1sFe8bEad2megb7w9yX7mE5_6Nb_NT14OCCaPjtOj6Vk/viewform) if you are interested in getting the cape when it becomes available for pre-orders.*
+
+The BeagleLogic cape. [Click here for more details](https://github.com/abhishek-kakkar/BeagleLogic/wiki/The-BeagleLogic-Cape). 
+
+*Please consider filling up this [short survey](https://docs.google.com/forms/d/1sFe8bEad2megb7w9yX7mE5_6Nb_NT14OCCaPjtOj6Vk/viewform) if you are interested to be a part of the batch of assembled capes when it becomes available.*
 
 [Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Build-BeagleLogic) for instructions on how to build BeagleLogic kernel modules
 
