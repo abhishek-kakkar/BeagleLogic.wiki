@@ -24,7 +24,7 @@ You should see something like:
 ```
 This means that the PRUs will be configured to capture logic data at 50 MHz, 1 byte (8 bits per sample) and one-shot capture.
 
-**If this didn't work**, check if you have "beaglelogic-pru0" and "beaglelogic-pru1" installed in /lib/firmware. If not, download them from (here)[http://goo.gl/770FTZ] and copy them into /lib/firmware , reboot and retry, it should work.
+**If this didn't work**, check if you have "beaglelogic-pru0" and "beaglelogic-pru1" installed in /lib/firmware. If not, download them from [here](http://goo.gl/770FTZ) and copy them into /lib/firmware, reboot and retry, it should work.
 
 At this point BeagleLogic cannot be run as it has no memory allocated to it. Allocate memory by writing the size in bytes to this sysfs attribute
 ```
@@ -48,6 +48,6 @@ And dmesg will show:
 ```
 Congratulations! You've just captured your first set of 32M Logic samples with BeagleLogic.
 
-Also, install the sigrok binaries with BeagleLogic support by downloading ["deploy.tar.gz"](https://drive.google.com/file/d/0B7U2bJEjkNeZRkxsZ2thWXRHbUk/view?usp=sharing) here and merging it with the /usr directory of the file system of your BeagleBone Black. *As of June 2015, compilation of libsigrok on Debian Wheezy is broken due to outdated version of libglib2.0, this will be fixed in an upcoming Debian Jessie Image for BeagleLogic*
+Also, install the sigrok binaries with BeagleLogic support by downloading ["deploy.tar.gz"](https://drive.google.com/file/d/0B7U2bJEjkNeZRkxsZ2thWXRHbUk/view?usp=sharing) here and merging the contents of /deploy inside it with the /usr directory of the file system of your BeagleBone Black. *As of June 2015, compilation of libsigrok on Debian Wheezy is broken due to outdated version of libglib2.0, this will be fixed in an upcoming Debian Jessie Image for BeagleLogic*
 
 Next Read: [Capturing and processing data](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Using-BeagleLogic:-Post-processing)
