@@ -8,9 +8,8 @@ Load the BeagleLogic device tree overlay using:
 ```
 echo BB-BEAGLELOGIC > /sys/devices/bone_capemgr.*/slots
 ```
-This should load the remoteproc and BeagleLogic kernel modules if they have been compiled in.
 
-Load BeagleLogic (if installed as a kernel module) using:
+Load BeagleLogic using (if it had been compiled into the kernel, you can skip this and check the logs):
 ```
 modprobe beaglelogic
 ```
@@ -24,6 +23,8 @@ You should see something like:
 [  385.063976] misc beaglelogic: Default sample rate=50000000 Hz, sampleunit=1, triggerflags=0. Buffer in units of 4194304 bytes each
 ```
 This means that the PRUs will be configured to capture logic data at 50 MHz, 1 byte (8 bits per sample) and one-shot capture.
+
+**If this didn't work**, check if you have "beaglelogic-pru0" and "beaglelogic-pru1" installed in /lib/firmware. If not, download them from (here)[http://goo.gl/770FTZ] and copy them into /lib/firmware , reboot and retry, it should work.
 
 At this point BeagleLogic cannot be run as it has no memory allocated to it. Allocate memory by writing the size in bytes to this sysfs attribute
 ```
@@ -46,4 +47,6 @@ And dmesg will show:
 [  969.127516] misc beaglelogic: capture session ended
 ```
 Congratulations! You've just captured your first set of 32M Logic samples with BeagleLogic.
-This can be passed onto sigrok-cli using the supported "binary format" for further viewing or processing right away.
+
+Next Read: (Capturing and processing data)[https://github.com/abhishek-kakkar/BeagleLogic/wiki/Using-BeagleLogic:-Post-processing]
+
