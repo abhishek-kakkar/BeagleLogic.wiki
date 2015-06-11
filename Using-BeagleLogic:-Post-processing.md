@@ -2,7 +2,7 @@ There are two ways of analyzing raw data using BeagleLogic and sigrok:
  1. Using /dev/beaglelogic   
  2. Using sigrok-cli with the 'beaglelogic' driver
 
-It is recommended to read the [Getting Started](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Getting-Started) page prior to this guide.
+It is recommended to read the [Getting Started](https://github.com/abhishek-kakkar/BeagleLogic/wiki/BeagleLogic-Primer-:-Getting-Started) page prior to this guide.
 
 ### 1. /dev/beaglelogic (processing on the host PC)
 
