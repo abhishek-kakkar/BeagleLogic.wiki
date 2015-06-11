@@ -2,7 +2,9 @@
 
 *To disable the HDMI cape, you need to edit uEnv.txt in the boot partition, which also shows up when you connect your BeagleBone to the computer as Mass Storage, or at /boot/uboot/uEnv.txt . Find and uncomment the line below the one that says "Disable HDMI". A similar procedure has to be followed for disabling the eMMC if so required.*
 
-*Assuming that BeagleLogic kernel module and the device tree overlay has been compiled in/installed into your BeagleBone Black*
+Make sure you are running kernel version **3.8.13-bone60** and above [use `uname -r`]. If not, update your kernel to the latest 3.8.13 version available (3.8.13-bone71 at the time of writing). BeagleLogic is not compatible with kernel versions 3.14 and 4.x yet but will be ported to 4.x kernels in the future.
+
+Install the PRU firmware files "beaglelogic-pru0" and "beaglelogic-pru1" from [this link](http://goo.gl/770FTZ) if you don't already have them installed in the `/lib/firmware` directory.
 
 Load the BeagleLogic device tree overlay using:  
 ```
@@ -23,8 +25,6 @@ You should see something like:
 [  385.063976] misc beaglelogic: Default sample rate=50000000 Hz, sampleunit=1, triggerflags=0. Buffer in units of 4194304 bytes each
 ```
 This means that the PRUs will be configured to capture logic data at 50 MHz, 1 byte (8 bits per sample) and one-shot capture.
-
-**If this didn't work**, check if you have "beaglelogic-pru0" and "beaglelogic-pru1" installed in /lib/firmware. If not, download them from [here](http://goo.gl/770FTZ) and copy them into /lib/firmware, reboot and retry, it should work.
 
 At this point BeagleLogic cannot be run as it has no memory allocated to it. Allocate memory by writing the size in bytes to this sysfs attribute
 ```
