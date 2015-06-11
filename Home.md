@@ -6,14 +6,13 @@ Want to know the internals of BeagleLogic? Here's a series of blog articles that
   *  [The PRU Side of things](http://theembeddedkitchen.net/beaglelogic-building-a-logic-analyzer-with-the-prus-part-1/449)
   * [Coming Soon] Kernel Driver
 
-
 The BeagleLogic cape. [Click here for more details](https://github.com/abhishek-kakkar/BeagleLogic/wiki/The-BeagleLogic-Cape). 
 
 *Please consider filling up this [short survey](https://docs.google.com/forms/d/1sFe8bEad2megb7w9yX7mE5_6Nb_NT14OCCaPjtOj6Vk/viewform) if you are interested to be a part of the batch of assembled capes when it becomes available.*
 
-[Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Build-BeagleLogic) for instructions on how to build BeagleLogic kernel modules
+[Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/BeagleLogic-Primer-:-Getting-Started) to get started with BeagleLogic.
 
-[Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Getting-Started) to get started, once the modules have been built and installed
+[Click Here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Build-BeagleLogic) for instructions on how to build BeagleLogic kernel modules
 
 BeagleLogic turns your BeagleBone [Black] into a 14-channel, 100Msps Logic Analyzer. Once loaded, it presents itself as a character device node **/dev/beaglelogic**.
 
