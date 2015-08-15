@@ -17,7 +17,7 @@ The core is stable at this point; improvements will be delivered as kernel, firm
 ## Capturing data
 After SSHing into the BeagleBone. you can directly use the dd and the sigrok commands as described in [Using BeagleLogic: Post Processing](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Using-BeagleLogic:-Post-processing) right away. No configuration, no loading of modules required as everything is managed on system boot.
 
-You can alternatively open up the web interface of BeagleLogic by logging onto port 4000 of your BeagleBone right away. The URL is usually http://192.168.7.2:4000/ if the BeagleBone is directly connected to your PC via USB.
+You can alternatively open up the web interface of BeagleLogic by logging onto port 4000 of your BeagleBone. The URL is usually http://192.168.7.2:4000/ if the BeagleBone is directly connected to your PC via USB.
 
 ## Sample Buffer size
 A default buffer of size 64 MB is reserved from the system RAM. If you need more space [or less space], you can manually change allocation by using this command, when reserve a 128MiB buffer chunk, for example *[128MiB = 128 * 1024 * 1024 bytes = 134217728 bytes]*
