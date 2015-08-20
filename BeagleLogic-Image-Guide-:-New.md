@@ -1,3 +1,6 @@
+Download the BeagleLogic system image (here!)[https://goo.gl/qxKPmj] 
+[897MB, Built on 17th August 2015, sha1sum=b046dadaec4011c31d4893d6fb35ca63efd8fe64].
+
 Just in time for the Hackaday Prize 2015, I'm introducing the BeagleLogic system image! This is much like a regular system image released for the BeagleBone Black that can be flashed to a SD card. When booting from the image, all the Getting Started processes are streamlined for a better out-of-the-box experience so that the user can focus on data capturing rather than getting stuff up and running.
 
 This image is based off the Debian 8.1 Jessie snapshot release of the BeagleBone Black, currently the one released on 2nd August 2015.
