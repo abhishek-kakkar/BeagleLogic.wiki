@@ -2,7 +2,7 @@
 
 ###### _Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
 
-[BeagleLogic "no-setup-required" setup](https://github.com/abhishek-kakkar/BeagleLogic/wiki/BeagleLogic-%22no-setup-required%22-setup:-Introducing-System-Image!)
+[BeagleLogic "no-setup-required" setup - get the SD Card image now!](https://github.com/abhishek-kakkar/BeagleLogic/wiki/BeagleLogic-%22no-setup-required%22-setup:-Introducing-System-Image!)
 
 Want to know the internals of BeagleLogic? Here's a series of blog articles that describe the internals of BeagleLogic:
   *  [The PRU Side of things](http://theembeddedkitchen.net/beaglelogic-building-a-logic-analyzer-with-the-prus-part-1/449)
