@@ -5,8 +5,6 @@ Just in time for the Hackaday Prize 2015, I'm introducing the BeagleLogic system
 
 This image is based off the Debian 8.1 Jessie snapshot release of the BeagleBone Black, currently the one released on 2nd August 2015.
 
-The link will be put up **here** shortly once the image is cleaned up and ready for release.
-
 ## Updating the image
 Updating brings improvements to the web interface (both frontend and backend) of BeagleLogic which is going to be soon under active development. Currently the way to update the image is to do a git pull of the BeagleLogic repository on the BeagleBone. This git repository is located in `/opt/BeagleLogic` so you have to do:
 ```
