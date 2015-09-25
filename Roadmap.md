@@ -9,6 +9,6 @@ This is the roadmap for the project. The web-frontend is scheduled to begin deve
     * Kernel Module & firmware based on the new remoteproc infrastructure for the PRUs
     * Sample buffer readout through */dev/beaglelogic*  
       At this stage, the core is fully usable to output the captured binary data via "dd".
-- [ ] user-space syscall wrapper for BeagleLogic [libbeaglelogic] : In progress
-- [ ] sigrok bindings : In progress
-- [ ] Web frontend & Node.js work : Enqueued
+- [o] user-space syscall wrapper for BeagleLogic [libbeaglelogic] : Preliminary
+- [x] sigrok bindings : Done and merged
+- [o] Web frontend & Node.js work : In progress
