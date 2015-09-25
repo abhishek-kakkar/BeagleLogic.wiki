@@ -1,3 +1,7 @@
+These cross-compilation instructions are out of date, but kept for historical reasons.
+
+The current way is to clone and compile the sigrok utilities within the BeagleBone Black itself.
+
 Clone the 4 principal repositories of sigrok into the directory in which BeagleLogic has been cloned:
 * libserialport git clone git://sigrok.org/libserialport
 * libsigrok git clone git://sigrok.org/libsigrok
