@@ -36,7 +36,8 @@ Gets or sets Samplerate in Hz. Legal values are between 1 to 100000000.
 _(as of now, the kernel module will wait until a complete 4 MB buffer is filled up, hence it is recommended to keep the sample rate reasonably high to reduce the waiting time)_
 
 ### sampleunit [rw]
-Sample unit: 0 = 8 bits ; 1 = 16 bits
+**Note: Due to an omission in the way this attribute displays, it incorrectly displays the values - 16bit,norle when it should actually be 8bit,norle and vice versa. Please read it the opposite way until it is fixed in the next release.**
+Sample unit: set to 1 = 8 bits ; set to 0 = 16 bits
 
 ### triggerflags [rw]
 0 = One-shot sampling [PRU halts after the buffer has been filled once]  
