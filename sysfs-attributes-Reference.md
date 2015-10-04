@@ -40,7 +40,7 @@ _(as of now, the kernel module will wait until a complete 4 MB buffer is filled 
 
 At module startup, BeagleLogic is configured to 8-bit mode by default.
 
-Sample unit: Set to 1 for 8 bit samples ; Set to 0 for 16 bit samples. Please disregard the displayed values of this attribute and configure accordingly for your usage.
+Write '1' to it for 8 bit samples ; Write '0' to it for 16 bit samples. Please disregard the displayed values of this attribute and configure accordingly for your usage.
 
 ### triggerflags [rw]
 0 = One-shot sampling [PRU halts after the buffer has been filled once]  
