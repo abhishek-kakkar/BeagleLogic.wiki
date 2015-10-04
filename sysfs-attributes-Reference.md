@@ -36,8 +36,11 @@ Gets or sets Samplerate in Hz. Legal values are between 1 to 100000000.
 _(as of now, the kernel module will wait until a complete 4 MB buffer is filled up, hence it is recommended to keep the sample rate reasonably high to reduce the waiting time)_
 
 ### sampleunit [rw]
-**Note: Due to an omission in the way this attribute displays, it incorrectly displays the values - 16bit,norle when it should actually be 8bit,norle and vice versa. Please read it the opposite way until it is fixed in the next release.**
-Sample unit: set to 1 = 8 bits ; set to 0 = 16 bits
+**Note: Due to a bug in the way this attribute displays its value, it displays "16bit,norle" when it should actually be "8bit,norle" and vice versa. Please read it the opposite way until it is fixed in the next release.**
+
+At module startup, BeagleLogic is configured to 8-bit mode by default.
+
+Sample unit: Set to 1 for 8 bit samples ; Set to 0 for 16 bit samples. Please disregard the displayed values of this attribute and configure accordingly for your usage.
 
 ### triggerflags [rw]
 0 = One-shot sampling [PRU halts after the buffer has been filled once]  
