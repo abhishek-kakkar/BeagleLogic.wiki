@@ -2,8 +2,6 @@ There are two ways of analyzing raw data using BeagleLogic and sigrok:
  1. Using /dev/beaglelogic   
  2. Using sigrok-cli with the 'beaglelogic' driver
 
-It is recommended to read the [Getting Started](https://github.com/abhishek-kakkar/BeagleLogic/wiki/BeagleLogic-Primer-:-Getting-Started) page prior to this guide.
-
 ### 1. /dev/beaglelogic (processing on the host PC)
 
 In this approach, data is directly from the BeagleLogic kernel driver. This is recommended when using BeagleLogic to sample at the highest possible sample rate i.e. 100MHz, 16-bit samples. There is no hardware triggering, capture begins as soon as a read() is requested from /dev/beaglelogic [Soft-triggering is realized when using BeagleLogic from within sigrok].
