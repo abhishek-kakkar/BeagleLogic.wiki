@@ -45,4 +45,4 @@ root@beaglebone:~$ depmod -a
 ````
 Now, modprobe should be able to load the BeagleLogic kernel module.
 
-Next Step: [Getting Started](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Getting-Started)
+Next Step: [Getting Started](https://github.com/abhishek-kakkar/BeagleLogic/wiki/BeagleLogic-Primer-:-Getting-Started)
