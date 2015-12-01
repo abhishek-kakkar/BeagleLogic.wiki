@@ -50,6 +50,6 @@ And dmesg will show:
 ```
 Congratulations! You've just captured your first set of 32M Logic samples with BeagleLogic.
 
-Also, install the sigrok binaries with BeagleLogic support by downloading ["deploy.tar.gz"](https://drive.google.com/file/d/0B7U2bJEjkNeZRkxsZ2thWXRHbUk/view?usp=sharing) here and merging the contents of /deploy inside it with the /usr directory of the file system of your BeagleBone Black. *As of June 2015, compilation of libsigrok on Debian Wheezy is broken due to outdated version of libglib2.0, ~~this will be fixed in an upcoming Debian Jessie Image for BeagleLogic~~*already released**
+Also, install the sigrok binaries with BeagleLogic support by downloading ["deploy.tar.gz"](https://drive.google.com/file/d/0B7U2bJEjkNeZRkxsZ2thWXRHbUk/view?usp=sharing) here and merging the contents of /deploy inside it with the /usr directory of the file system of your BeagleBone Black. *As of June 2015, compilation of libsigrok on Debian Wheezy is broken due to outdated version of libglib2.0, ~~this will be fixed in an upcoming Debian Jessie Image for BeagleLogic~~_already released_*
 
 Next Read: [Capturing and processing data](https://github.com/abhishek-kakkar/BeagleLogic/wiki/Using-BeagleLogic:-Post-processing)
