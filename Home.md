@@ -5,6 +5,7 @@
 ***
 
 **NEWS:**
+BeagleLogic now has a forum at https://groups.google.com/forum/#!forum/beaglelogic . Please use this discussions related to the BeagleLogic project. If you find a bug in the code, please open a GitHub issue.
 
 [BeagleLogic "no-setup-required" setup - get the SD Card image now!](https://github.com/abhishek-kakkar/BeagleLogic/wiki/BeagleLogic-%22no-setup-required%22-setup:-Introducing-System-Image!)
 
@@ -16,9 +17,6 @@ Want to know the internals of BeagleLogic?
 *Please consider filling up this [short survey](https://docs.google.com/forms/d/1sFe8bEad2megb7w9yX7mE5_6Nb_NT14OCCaPjtOj6Vk/viewform) if you are interested to be a part of the batch of assembled capes when it becomes available.*
 
 ***
-
-BeagleLogic now has a forum at https://groups.google.com/forum/#!forum/beaglelogic for discussions related to the BeagleLogic project.
-
 BeagleLogic turns your BeagleBone [Black] into a 14-channel, 100Msps Logic Analyzer. Once loaded, it presents itself as a character device node **/dev/beaglelogic**.
 
 The core of the logic analyzer is the 'beaglelogic' kernel module that reserves memory for and drives the two Programmable Real-Time Units (PRU) via the remoteproc interface wherein the PRU directly writes logic samples to the System Memory (DDR RAM) at the configured sample rate one-shot or continuously without intervention from the ARM core.
