@@ -1,6 +1,6 @@
-# ![logo](https://github.com/abhishek-kakkar/BeagleLogic/blob/master/logo.png)  
+![logo](https://github.com/abhishek-kakkar/BeagleLogic/blob/master/logo.png)  
 
-###### _Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
+_Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
 
 ***
 
