@@ -17,6 +17,8 @@ Want to know the internals of BeagleLogic?
 
 ***
 
+BeagleLogic now has a forum at https://groups.google.com/forum/#!forum/beaglelogic for discussions related to the BeagleLogic project.
+
 BeagleLogic turns your BeagleBone [Black] into a 14-channel, 100Msps Logic Analyzer. Once loaded, it presents itself as a character device node **/dev/beaglelogic**.
 
 The core of the logic analyzer is the 'beaglelogic' kernel module that reserves memory for and drives the two Programmable Real-Time Units (PRU) via the remoteproc interface wherein the PRU directly writes logic samples to the System Memory (DDR RAM) at the configured sample rate one-shot or continuously without intervention from the ARM core.
