@@ -5,6 +5,7 @@ _Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
 ***
 
 **NEWS:**
+
 BeagleLogic now has a forum at https://groups.google.com/forum/#!forum/beaglelogic . Please use this discussions related to the BeagleLogic project. If you find a bug in the code, please open a GitHub issue.
 
 [BeagleLogic "no-setup-required" setup - get the SD Card image now!](https://github.com/abhishek-kakkar/BeagleLogic/wiki/BeagleLogic-%22no-setup-required%22-setup:-Introducing-System-Image!)
