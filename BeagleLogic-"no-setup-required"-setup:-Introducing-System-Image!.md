@@ -9,7 +9,7 @@ This image is based off the Debian 8.1 Jessie snapshot release of the BeagleBone
 Updating brings improvements to the web interface (both frontend and backend) of BeagleLogic which is going to be soon under active development. Currently the way to update the image is to do a git pull of the BeagleLogic repository on the BeagleBone. This git repository is located in `/opt/BeagleLogic` so you have to do:
 ```
 cd /opt/BeagleLogic
-git pull
+sudo git pull
 ```
 After updating the repo, you will have to reboot for changes to take effect.
 
