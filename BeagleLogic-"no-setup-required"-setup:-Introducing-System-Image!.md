@@ -3,7 +3,7 @@ Download the BeagleLogic system image [here!](https://goo.gl/udGJOM)
 
 Introducing the BeagleLogic system image! This is much like a regular system image released for the BeagleBone Black that can be flashed to a SD card. When booting from the image, all the Getting Started processes are streamlined for a better out-of-the-box experience so that the user can focus on data capturing rather than getting stuff up and running.
 
-The current image is based off the Debian 8.4 Jessie snapshot release of the BeagleBone Black, currently the one released on 10th April 2016.
+The current image is based off the Debian 8.4 Jessie snapshot release of the BeagleBone Black, the one released on 10th April 2016.
 
 ## Changes from previous image release in August 2015
   * Update to latest Debian snapshot
