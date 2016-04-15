@@ -1,9 +1,14 @@
-Download the BeagleLogic system image [here!](https://goo.gl/qxKPmj)  
-[897MB, Built on 17th August 2015, sha1sum=b046dadaec4011c31d4893d6fb35ca63efd8fe64].
+Download the BeagleLogic system image [here!](https://goo.gl/udGJOM)  
+[900MB, Built on 15th April 2016, sha1sum=6ee60093a9b019d1a1ad046663301a084cd7d5dc].
 
-Just in time for the Hackaday Prize 2015, I'm introducing the BeagleLogic system image! This is much like a regular system image released for the BeagleBone Black that can be flashed to a SD card. When booting from the image, all the Getting Started processes are streamlined for a better out-of-the-box experience so that the user can focus on data capturing rather than getting stuff up and running.
+Introducing the BeagleLogic system image! This is much like a regular system image released for the BeagleBone Black that can be flashed to a SD card. When booting from the image, all the Getting Started processes are streamlined for a better out-of-the-box experience so that the user can focus on data capturing rather than getting stuff up and running.
 
-This image is based off the Debian 8.1 Jessie snapshot release of the BeagleBone Black, currently the one released on 2nd August 2015.
+The current image is based off the Debian 8.4 Jessie snapshot release of the BeagleBone Black, currently the one released on 10th April 2016.
+
+## Changes from previous image release in August 2015
+  * Update to latest Debian snapshot
+  * Image customization done using qemu-user-static/chroot, next step is to automate the process
+  * sigrok upgraded to 0.4.0 and installed as Debian packages rather than installed from source
 
 ## Updating the image
 Updating brings improvements to the web interface (both frontend and backend) of BeagleLogic which is going to be soon under active development. Currently the way to update the image is to do a git pull of the BeagleLogic repository on the BeagleBone. This git repository is located in `/opt/BeagleLogic` so you have to do:
