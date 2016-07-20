@@ -5,7 +5,7 @@ _Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
 ***
 
 **NEWS:**
-PRUDAQ users go [here]().
+Introducing analog sampling in BeagleLogic through PRUDAQ. Read [here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/PRUDAQ).
 
 BeagleLogic now has a forum at https://groups.google.com/forum/#!forum/beaglelogic . Please use this discussions related to the BeagleLogic project. If you find a bug in the code, please open a GitHub issue.
 
