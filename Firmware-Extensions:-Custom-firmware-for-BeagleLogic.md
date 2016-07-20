@@ -7,3 +7,7 @@ Other examples include reading in analog data for SDR/datalogging applications. 
 To add a custom firmware into the BeagleLogic tree, the requirement is that the firmware sources be made available under a GPLv2 only license. **No firmware blobs will be accepted into the BeagleLogic repository**. The firmware must have its own build rules and Makefile - you may use the firmware bundled with BeagleLogic as a starting point. The firmware also needs to be transparent to the BeagleLogic kernel layer - only a firmware reload is required for the PRUs so PRU0 firmware needs to be modified with care. PRU1 firmware can be adapted to different data formats or to follow a clock signal given as input, for example.
 
 Custom firmware may be placed into subdirectories in 'beaglelogic-firmware/extensions/' directory. Make a directory with your firmware and submit as a pull request. Test the new firmware with existing BeagleLogic kernel drivers before submitting.
+
+## Supported boards
+
+PRUDAQ is the first supported custom firmware, and the source files are available in the tree [here](https://github.com/abhishek-kakkar/BeagleLogic/tree/master/beaglelogic-firmware/custom/prudaq)
