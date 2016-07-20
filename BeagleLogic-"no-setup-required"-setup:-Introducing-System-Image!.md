@@ -1,6 +1,8 @@
 Download the BeagleLogic system image [here!](https://goo.gl/udGJOM)  
 [900MB, Built on 15th April 2016, sha1sum=6ee60093a9b019d1a1ad046663301a084cd7d5dc].
 
+For PRUDAQ users, the image is available [here](https://docs.google.com/uc?id=0B72G9e_R3TcnNGFZSEF4bDNYU00&export=download). Go to their [QuickStart](https://github.com/google/prudaq/wiki/QuickStart#option-1-use-the-beaglelogic-system-image) page to get started with the image once you have downloaded it.
+
 Introducing the BeagleLogic system image! This is much like a regular system image released for the BeagleBone Black that can be flashed to a SD card. When booting from the image, all the Getting Started processes are streamlined for a better out-of-the-box experience so that the user can focus on data capturing rather than getting stuff up and running.
 
 The current image is based off the Debian 8.4 Jessie snapshot release of the BeagleBone Black, the one released on 10th April 2016.
