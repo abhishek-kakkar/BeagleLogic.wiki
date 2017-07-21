@@ -4,6 +4,8 @@ _Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
 
 ***
 
+**INFO:** The contents of this wiki will be migrated over to ReadTheDocs.io at https://beaglelogic.readthedocs.io/ in the course of the next few weeks.
+
 **NEWS:**
 Introducing analog sampling in BeagleLogic through PRUDAQ. Read [here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/PRUDAQ).
 
