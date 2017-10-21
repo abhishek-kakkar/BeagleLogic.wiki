@@ -4,6 +4,8 @@ _Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
 
 ***
 
+**NEWS:** Announcing [BeagleLogic Standalone](https://standalone.beaglelogic.net) - a turnkey logic analyzer based on BeagleLogic
+
 **INFO:** The contents of this wiki will be migrated over to ReadTheDocs.io at https://beaglelogic.readthedocs.io/ in the course of the next few weeks.
 
 **NEWS:**
