@@ -53,7 +53,7 @@ If data is not removed fast enough as it arrived, it may be overwritten. Kernel 
 ### state [rw]
 *For use with mmap interface only, not to be mixed with read() operation [which auto-triggers the sampling]*  
 Writing a 1 to it triggers sampling. Writing a 0 aborts a currently running sampling operation.  
-While BeagleLogic is running a sampling operation, this blccks and returns the sequence number of the last buffer written.
+While BeagleLogic is running a sampling operation, this blocks and returns the sequence number of the last buffer written.
 
 ### lasterror [readonly]
 Reading this attribute blocks until the current sampling operation is in progress. It returns 0 if no buffer overrun had occurred during transfer; kernel logs are to be inspected if this is non-zero.
