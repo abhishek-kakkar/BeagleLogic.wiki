@@ -4,11 +4,10 @@ _Bootstrapped in 2014 as a Google Summer of Code Project under BeagleBoard.org._
 
 ***
 
-**NEWS:** Announcing [BeagleLogic Standalone](https://standalone.beaglelogic.net) - a turnkey logic analyzer based on BeagleLogic
+**NEWS (July 2020) :** BeagleLogic is out of limbo and has successfully been ported to the 5.4-ti kernel. More info and document reorganisation in the coming weeks.
 
-**INFO:** The contents of this wiki will be migrated over to ReadTheDocs.io at https://beaglelogic.readthedocs.io/ in the course of the next few weeks.
-
-**NEWS:**
+**NEWS (October 2017) :** Announcing [BeagleLogic Standalone](https://standalone.beaglelogic.net) - a turnkey logic analyzer based on BeagleLogic
+**NEWS (July 2016) :**
 Introducing analog sampling in BeagleLogic through PRUDAQ. Read [here](https://github.com/abhishek-kakkar/BeagleLogic/wiki/PRUDAQ).
 
 BeagleLogic now has a forum at https://groups.google.com/forum/#!forum/beaglelogic . Please use this discussions related to the BeagleLogic project. If you find a bug in the code, please open a GitHub issue.
